@@ -7,6 +7,7 @@
   <meta name="description" content="Privacy Policy of Taskboost.ai and the apps it operates." />
   <link rel="canonical" href="https://taskboost.ai/privacy" />
   <link rel="icon" href="assets/logo.png" />
+  <script src="consent.js" defer></script>
   <style>
     :root { --ink: #14161a; --muted: #5b6270; --line: #e6e8ec; --accent: #4f46e5; }
     * { box-sizing: border-box; }
@@ -21,6 +22,8 @@
     h1 { font-size: 40px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
     .updated { color: var(--muted); margin: 0 0 40px; }
     h2 { font-size: 22px; margin: 40px 0 10px; }
+    h3 { font-size: 17px; margin: 22px 0 4px; }
+    code { font-size: 14px; background: #eef0f4; padding: 1px 5px; border-radius: 4px; }
     ul { padding-left: 22px; }
     li { margin: 6px 0; }
     a { color: var(--accent); }
@@ -48,13 +51,40 @@
       Contact: <a href="mailto:jurgen@taskboost.ai">jurgen@taskboost.ai</a></p>
 
     <h2>2. Data we collect on this website</h2>
-    <ul>
-      <li><strong>Contact details</strong> you send us by email or through a form (name, email, company, message), used only to reply to you.</li>
-      <li><strong>Usage data</strong> collected by Google Analytics (pages visited, device and browser type, approximate location), used to understand how the site is used.</li>
-      <li>Technical data that our hosting provider (Vercel) processes to deliver the site, such as IP address and request logs.</li>
-    </ul>
+    <h3>Hosting (Vercel)</h3>
+    <p>Our site is hosted by Vercel Inc., USA. To deliver the pages, Vercel processes technical data such as your IP
+      address, browser type and the time of the request in server logs. This is necessary to run the site
+      (Art. 6(1)(f) GDPR). Vercel is certified under the EU-U.S. Data Privacy Framework.</p>
+    <h3>Fonts and images</h3>
+    <p>Fonts and images are stored on our own server. Your browser does not connect to Google Fonts or other image
+      services when you visit us.</p>
+    <h3>Contact by email or WhatsApp</h3>
+    <p>If you email us or use our WhatsApp link, we process the details you send (name, contact details, message)
+      only to answer you (Art. 6(1)(b) GDPR). WhatsApp is run by WhatsApp Ireland Ltd. under its own privacy terms.</p>
+    <h3>Reviews</h3>
+    <p>If you submit a review, we store your name, optional company and role, rating and text. After we approve it,
+      these are shown publicly on our website. You can ask us at any time to remove your review.</p>
+    <h3>Links to LinkedIn</h3>
+    <p>Our pages contain plain links to LinkedIn profiles. No data is sent to LinkedIn unless you click a link.</p>
 
-    <h2>3. Our Meta apps (Facebook and Instagram)</h2>
+    <h2 id="cookies">3. Cookies, local storage and analytics</h2>
+    <p>When you first visit, a banner asks for your choice. Rejecting is as easy as accepting, and nothing that
+      tracks you is loaded before you decide.</p>
+    <ul>
+      <li><strong>Necessary (always on):</strong> your language choice (<code>tb_lang</code>) and your cookie choice
+        (<code>tb_consent</code>, kept 12 months) are saved in your browser's local storage. They are needed for
+        the features you asked for (§25(2) TDDDG) and are never sent to us.</li>
+      <li><strong>Analytics (only with your consent):</strong> Google Analytics 4 by Google Ireland Ltd. sets the
+        cookies <code>_ga</code> and <code>_ga_*</code> (up to 2 years) to count visits and see which pages are used.
+        IP addresses are shortened, Google signals and ad personalisation are switched off. Data may be transferred
+        to Google LLC in the USA, which is certified under the EU-U.S. Data Privacy Framework. Legal basis: your
+        consent (Art. 6(1)(a) GDPR, §25(1) TDDDG).</li>
+    </ul>
+    <p>You can change or withdraw your consent at any time with
+      <a href="#" data-cookie-settings>Cookie settings</a> (also in the footer of our homepage). Withdrawal applies to
+      the future.</p>
+
+    <h2>4. Our Meta apps (Facebook and Instagram)</h2>
     <p>Our Meta apps are used only to manage our own Facebook Pages, Instagram accounts and ad accounts: publishing
       our own posts, reels and stories, reading the statistics of our own accounts and running our own ads.</p>
     <ul>
@@ -64,19 +94,21 @@
       <li>Aggregated, anonymous ad results (reach, impressions, clicks) are used only to improve our own campaigns.</li>
     </ul>
 
-    <h2>4. Legal basis</h2>
+    <h2>5. Legal basis</h2>
     <p>We process data to answer your requests (Art. 6(1)(b) GDPR), with your consent for analytics (Art. 6(1)(a) GDPR)
       and on our legitimate interest in running and improving our services (Art. 6(1)(f) GDPR).</p>
 
-    <h2>5. How long we keep data</h2>
+    <h2>6. How long we keep data</h2>
     <p>We keep data only as long as needed for the purpose it was collected for, or as required by law. Emails are
-      deleted when they are no longer needed; analytics data is kept for up to 14 months.</p>
+      deleted when they are no longer needed; analytics data is kept for up to 14 months; server logs are kept
+      only for a short time by our host.</p>
 
-    <h2>6. Sharing</h2>
+    <h2>7. Sharing</h2>
     <p>We do not sell personal data. We only use service providers needed to run our services (Vercel for hosting,
-      Google Analytics, Meta Platforms for our social media accounts), each under their own privacy terms.</p>
+      Google Analytics only with your consent,
+      Meta Platforms for our social media accounts), each under their own privacy terms.</p>
 
-    <h2 id="data-deletion">7. Your rights and data deletion</h2>
+    <h2 id="data-deletion">8. Your rights and data deletion</h2>
     <p>You can ask us at any time to access, correct, delete or export your personal data, or object to its use.
       To request deletion of any data related to you, including data connected to our Meta apps, email
       <a href="mailto:jurgen@taskboost.ai?subject=Data%20deletion%20request">jurgen@taskboost.ai</a> with the subject
@@ -84,12 +116,12 @@
     <p>You also have the right to lodge a complaint with a data protection authority, such as the Berlin
       Commissioner for Data Protection and Freedom of Information.</p>
 
-    <h2>8. Changes</h2>
+    <h2>9. Changes</h2>
     <p>We may update this policy. The date at the top always shows the latest version.</p>
   </main>
 
   <footer>
-    <div class="wrap">© 2026 Taskboost.ai · <a href="/">taskboost.ai</a> · <a href="mailto:jurgen@taskboost.ai">jurgen@taskboost.ai</a></div>
+    <div class="wrap">© 2026 Taskboost.ai · <a href="/">taskboost.ai</a> · <a href="#" data-cookie-settings>Cookie settings</a> · <a href="mailto:jurgen@taskboost.ai">jurgen@taskboost.ai</a></div>
   </footer>
 </body>
 </html>

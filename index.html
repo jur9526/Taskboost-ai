@@ -1,14 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CV8MZZE5X8"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-CV8MZZE5X8');
-  </script>
+  <!-- Google Analytics loads ONLY after consent (GDPR / TDDDG): see consent.js -->
+  <script src="consent.js" defer></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
@@ -63,9 +57,7 @@
   <link rel="icon" type="image/png" href="assets/logo.png" />
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="assets/fonts/inter.css" rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -462,7 +454,7 @@
           <!-- Real Estate -->
           <div class="industry-card reveal" onclick="toggleIndustry(this)">
             <div class="industry-img">
-              <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=700&h=280&fit=crop&q=80&auto=format" alt="Real estate AI automation" loading="lazy"/>
+              <img src="assets/img/photo-1570129477492-45c003edd2be.jpg" alt="Real estate AI automation" loading="lazy"/>
               <div class="industry-img-overlay"></div>
             </div>
             <div class="industry-header">
@@ -491,7 +483,7 @@
           <!-- Medical -->
           <div class="industry-card reveal" onclick="toggleIndustry(this)">
             <div class="industry-img">
-              <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=700&h=280&fit=crop&q=80&auto=format" alt="Medical clinic AI automation" loading="lazy"/>
+              <img src="assets/img/photo-1631217868264-e5b90bb7e133.jpg" alt="Medical clinic AI automation" loading="lazy"/>
               <div class="industry-img-overlay"></div>
             </div>
             <div class="industry-header">
@@ -520,7 +512,7 @@
           <!-- E-Commerce -->
           <div class="industry-card reveal" onclick="toggleIndustry(this)">
             <div class="industry-img">
-              <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700&h=280&fit=crop&q=80&auto=format" alt="E-commerce AI automation" loading="lazy"/>
+              <img src="assets/img/photo-1556742049-0cfed4f6a45d.jpg" alt="E-commerce AI automation" loading="lazy"/>
               <div class="industry-img-overlay"></div>
             </div>
             <div class="industry-header">
@@ -549,7 +541,7 @@
           <!-- Restaurants & Hospitality -->
           <div class="industry-card reveal" onclick="toggleIndustry(this)">
             <div class="industry-img">
-              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&h=280&fit=crop&q=80&auto=format" alt="Restaurant AI automation" loading="lazy"/>
+              <img src="assets/img/photo-1414235077428-338989a2e8c0.jpg" alt="Restaurant AI automation" loading="lazy"/>
               <div class="industry-img-overlay"></div>
             </div>
             <div class="industry-header">
@@ -1652,9 +1644,8 @@
       <div class="footer-bottom">
         <p data-i18n="footer_copy">&copy; 2026 Taskboost.ai · All rights reserved · Berlin, Germany</p>
         <div class="footer-legal">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Imprint</a>
-          <a href="#">Terms of Service</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="#" data-cookie-settings>Cookie settings</a>
         </div>
       </div>
     </div>
